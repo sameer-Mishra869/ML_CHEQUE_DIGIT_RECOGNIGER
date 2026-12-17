@@ -1,0 +1,28 @@
+[theme]
+base = "light"
+primaryColor = "#8C2F39"
+backgroundColor = "#FBF5E9"
+secondaryBackgroundColor = "#F2E6CF"
+textColor = "#4A2E22"
+linkColor = "#8C2F39"
+borderColor = "#C8B397"
+dataframeBorderColor = "#C8B397"
+dataframeHeaderBackgroundColor = "#EADAC0"
+codeBackgroundColor = "#F2E6CF"
+font = "serif"
+headingFont = "serif"
+chartCategoricalColors = ["#8C2F39", "#D9A21B", "#5E7D4A", "#9E5A47", "#4A2E22", "#B85C5A", "#A66A2E", "#7A4E3A"]
+chartSequentialColors = ["#FBF5E9", "#F2E6CF", "#E6C7B2", "#D49B8C", "#B85C5A", "#9E3E44", "#8C2F39", "#6E2129", "#54181E"]
+
+[theme.sidebar]
+backgroundColor = "#F2E6CF"
+secondaryBackgroundColor = "#EADAC0"
+primaryColor = "#8C2F39"
+textColor = "#4A2E22"
+linkColor = "#8C2F39"
+borderColor = "#C8B397"
+font = "serif"
+headingFont = "serif"
+
+[browser]
+gatherUsageStats = false

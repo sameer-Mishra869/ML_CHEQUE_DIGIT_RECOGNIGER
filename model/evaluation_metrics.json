@@ -1,0 +1,549 @@
+{
+  "dataset": {
+    "name": "sklearn.datasets.load_digits",
+    "total_samples": 1797,
+    "train_samples": 1437,
+    "augmented_train_pool": 4311,
+    "test_samples": 360,
+    "n_features": 64,
+    "image_shape": [
+      8,
+      8
+    ],
+    "pixel_range": [
+      0,
+      16
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "split_ratio": "80/20 stratified",
+    "random_state": 42,
+    "class_counts": {
+      "0": 178,
+      "1": 182,
+      "2": 177,
+      "3": 183,
+      "4": 181,
+      "5": 182,
+      "6": 181,
+      "7": 179,
+      "8": 174,
+      "9": 180
+    }
+  },
+  "best_params": {
+    "svc_baseline": {
+      "clf__C": 1,
+      "clf__gamma": 0.1,
+      "clf__kernel": "poly"
+    },
+    "knn_baseline": {
+      "clf__metric": "euclidean",
+      "clf__n_neighbors": 5,
+      "clf__weights": "uniform"
+    },
+    "svc_augmented": {
+      "clf__C": 1,
+      "clf__gamma": "scale",
+      "clf__kernel": "rbf"
+    },
+    "knn_augmented": {
+      "clf__metric": "euclidean",
+      "clf__n_neighbors": 3,
+      "clf__weights": "distance"
+    }
+  },
+  "raw_svc_cv_accuracy": 99.16,
+  "raw_svc_aug_cv_accuracy": 99.1,
+  "keep_augmented": true,
+  "comparison": [
+    {
+      "Model": "SVC (Baseline, Calibrated)",
+      "CV Accuracy (%)": 99.1,
+      "CV Std (%)": 0.17,
+      "Test Accuracy (%)": 98.61,
+      "Macro Precision (%)": 98.64,
+      "Macro Recall (%)": 98.6,
+      "Macro F1 (%)": 98.6,
+      "Log Loss": 0.0945,
+      "Test Pred Time (ms)": 4.11,
+      "ms / Digit": 0.0114
+    },
+    {
+      "Model": "KNN (Baseline, Tuned)",
+      "CV Accuracy (%)": 98.75,
+      "CV Std (%)": 0.75,
+      "Test Accuracy (%)": 98.33,
+      "Macro Precision (%)": 98.34,
+      "Macro Recall (%)": 98.31,
+      "Macro F1 (%)": 98.3,
+      "Log Loss": 0.13,
+      "Test Pred Time (ms)": 14.94,
+      "ms / Digit": 0.0415
+    },
+    {
+      "Model": "SVC (Augmented, Calibrated)",
+      "CV Accuracy (%)": 99.17,
+      "CV Std (%)": 0.35,
+      "Test Accuracy (%)": 99.17,
+      "Macro Precision (%)": 99.2,
+      "Macro Recall (%)": 99.15,
+      "Macro F1 (%)": 99.16,
+      "Log Loss": 0.0836,
+      "Test Pred Time (ms)": 33.51,
+      "ms / Digit": 0.0931
+    },
+    {
+      "Model": "KNN (Augmented, Tuned)",
+      "CV Accuracy (%)": 98.54,
+      "CV Std (%)": 0.67,
+      "Test Accuracy (%)": 98.33,
+      "Macro Precision (%)": 98.36,
+      "Macro Recall (%)": 98.3,
+      "Macro F1 (%)": 98.29,
+      "Log Loss": 0.3182,
+      "Test Pred Time (ms)": 3.18,
+      "ms / Digit": 0.0088
+    }
+  ],
+  "confusion_matrix_svc": [
+    [
+      36,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      36,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      35,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      37,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      36,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      37,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      36,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      36,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      33,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      35
+    ]
+  ],
+  "confusion_matrix_knn": [
+    [
+      36,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      36,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      35,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      37,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      36,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      37,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      36,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      36,
+      0,
+      0
+    ],
+    [
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      31,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      34
+    ]
+  ],
+  "confusion_matrix_svc_baseline": [
+    [
+      35,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      36,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      35,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      37,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      36,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      37,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      35,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      36,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      33,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      35
+    ]
+  ],
+  "confused_pairs": [
+    {
+      "Model": "SVC (Augmented, Calibrated)",
+      "True Digit": 8,
+      "Predicted Digit": 1,
+      "Errors": 2
+    },
+    {
+      "Model": "SVC (Augmented, Calibrated)",
+      "True Digit": 9,
+      "Predicted Digit": 7,
+      "Errors": 1
+    },
+    {
+      "Model": "KNN (Augmented, Tuned)",
+      "True Digit": 8,
+      "Predicted Digit": 1,
+      "Errors": 3
+    },
+    {
+      "Model": "KNN (Augmented, Tuned)",
+      "True Digit": 8,
+      "Predicted Digit": 9,
+      "Errors": 1
+    },
+    {
+      "Model": "KNN (Augmented, Tuned)",
+      "True Digit": 9,
+      "Predicted Digit": 7,
+      "Errors": 1
+    },
+    {
+      "Model": "KNN (Augmented, Tuned)",
+      "True Digit": 9,
+      "Predicted Digit": 8,
+      "Errors": 1
+    },
+    {
+      "Model": "SVC (Baseline, Calibrated)",
+      "True Digit": 8,
+      "Predicted Digit": 1,
+      "Errors": 2
+    },
+    {
+      "Model": "SVC (Baseline, Calibrated)",
+      "True Digit": 0,
+      "Predicted Digit": 4,
+      "Errors": 1
+    },
+    {
+      "Model": "SVC (Baseline, Calibrated)",
+      "True Digit": 6,
+      "Predicted Digit": 8,
+      "Errors": 1
+    },
+    {
+      "Model": "SVC (Baseline, Calibrated)",
+      "True Digit": 9,
+      "Predicted Digit": 7,
+      "Errors": 1
+    }
+  ],
+  "selected_model": "SVC (Augmented, Calibrated)",
+  "selected_knn_model": "KNN (Augmented, Tuned)"
+}
