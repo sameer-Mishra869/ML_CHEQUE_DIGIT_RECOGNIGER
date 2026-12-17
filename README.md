@@ -5,7 +5,7 @@
 > **UI Aesthetic:** Vintage Indian Bank Ledger & Cheque Book (`#FBF5E9` cream paper, `#8C2F39` maroon, `#D9A21B` mustard, `#5E7D4A` olive, `#4A2E22` coffee brown)
 
 ---
-
+Streamlit Link https://mlchequedigitrecogniger-p9j6phwuxqdrvlfafqpnyj.streamlit.app/
 ## 1. Project Overview
 
 Bank branch clerks read high volumes of handwritten cheques every day. This project implements an end-to-end **handwritten cheque digit recognizer** trained on scikit-learn's `load_digits()` dataset (enhanced with leak-free training-only handwriting augmentation) and deployed as a vintage-ledger **Streamlit** web application (`app/app.py`).
