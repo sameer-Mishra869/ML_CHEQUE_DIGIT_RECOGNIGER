@@ -60,8 +60,8 @@ cheque-digit-recognizer/
 
 ```bash
 # 1. Clone the repository and enter the project folder
-git clone <your-repo-url>
-cd cheque-digit-recognizer
+git clone https://github.com/sameer-Mishra869/ML_CHEQUE_DIGIT_RECOGNIGER.git
+cd ML_CHEQUE_DIGIT_RECOGNIGER
 
 # 2. Create and activate a Python virtual environment
 python3 -m venv .venv
